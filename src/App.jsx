@@ -103,7 +103,7 @@ const App = () => {
             <CalligraphyLogo />
             <div className="flex flex-col leading-none text-left">
               <span className="text-xl md:text-[22px] font-black text-[#E67E22] tracking-tighter uppercase">EGAO WORKS</span>
-              <span className="text-[10px] text-slate-400 font-bold mt-1 uppercase tracking-widest text-left text-left">ITで、街をもっと笑顔に</span>
+              <span className="text-[10px] text-slate-400 font-bold mt-1 uppercase tracking-widest text-left text-left">ITで, 街をもっと笑顔に</span>
             </div>
           </div>
           <div className="hidden md:flex items-center gap-8 text-[15px] font-bold text-slate-600">
@@ -128,10 +128,10 @@ const App = () => {
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6">
           <div className="mb-6 inline-block bg-white/10 backdrop-blur-sm p-1 rounded-full border border-white/20 text-center">
-            <div className="bg-white text-[#E67E22] px-4 py-1.5 rounded-full font-black text-xs md:text-sm uppercase tracking-tighter">いらっしゃいませ！ 😊</div>
+            <div className="bg-white text-[#E67E22] px-4 py-1.5 rounded-full font-black text-xs md:text-sm uppercase tracking-tighter">いらっしゃいませ! 😊</div>
           </div>
-          <h1 className="font-shuji text-[32px] md:text-6xl lg:text-[76px] font-black mb-10 leading-[1.1] tracking-tighter text-white drop-shadow-[0_4px_15px_rgba(0,0,0,0.6)] text-center text-center">看板だけじゃ伝えきれない<br />お店の魅力、動き出します</h1>
-          <p className="text-base md:text-xl mb-12 text-white font-bold max-w-3xl mx-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)] text-center text-center">あなたの街のデジタル御用聞き、EGAO WORKS<br />想いをカタチにする魔法をかけにきました</p>
+          <h1 className="font-shuji text-[32px] md:text-6xl lg:text-[76px] font-black mb-10 leading-[1.1] tracking-tighter text-white drop-shadow-[0_4px_15px_rgba(0,0,0,0.6)] text-center text-center">看板だけじゃ伝えきれない<br />お店の魅力, 動き出します</h1>
+          <p className="text-base md:text-xl mb-12 text-white font-bold max-w-3xl mx-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)] text-center text-center">あなたの街のデジタル御用聞き, EGAO WORKS<br />想いをカタチにする魔法をかけにきました</p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">
             <a href={lineUrl} target="_blank" rel="noopener noreferrer" className="bg-[#4ADE80] text-white px-10 py-4 rounded-full font-black text-[17px] hover:bg-green-600 shadow-xl transition-all flex items-center gap-2 w-full sm:w-auto justify-center">
               <MessageCircle size={22} /> LINEで無料相談
@@ -146,7 +146,7 @@ const App = () => {
       <section id="works" className="py-24 md:py-32 bg-white overflow-hidden text-center">
         <div className="max-w-7xl mx-auto px-6 mb-20">
           <h2 className="text-3xl md:text-5xl font-black text-slate-800 tracking-tighter mb-4 text-center">想いをカタチにした作品たち</h2>
-          <p className="text-slate-500 font-bold italic text-center">HP、LP、キャラクター…… 規則正しく、丁寧に仕上げます</p>
+          <p className="text-slate-500 font-bold italic text-center">HP, LP, キャラクター…… 規則正しく, 丁寧に仕上げます</p>
         </div>
         <div className="relative mb-16">
           <div className="animate-marquee">
@@ -180,9 +180,9 @@ const App = () => {
         </div>
       </section>
 
-      <section id="moya" className="py-24 md:py-32 bg-slate-50 px-4 md:px-6 relative overflow-hidden text-center">
+      <section id="moya" className="py-24 md:py-32 bg-slate-50 px-4 md:px-6 relative overflow-hidden text-center text-center">
         <div className="max-w-7xl mx-auto relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-shuji font-black mb-20 inline-block bg-white px-8 py-4 border-4 border-slate-900 shadow-[8px_8px_0_0_rgba(0,0,0,1)] -rotate-1 text-center text-center">こんな“もやもや”はありませんか？</h2>
+          <h2 className="text-3xl md:text-5xl font-shuji font-black mb-20 inline-block bg-white px-8 py-4 border-4 border-slate-900 shadow-[8px_8px_0_0_rgba(0,0,0,1)] -rotate-1 text-center text-center text-center">こんな“もやもや”はありませんか？</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center text-center">
             {ASSETS.manga.map((_, index) => (
               <div key={index} className="bg-white border-4 border-slate-900 relative aspect-[3/5] overflow-hidden shadow-[4px_4px_0_0_rgba(0,0,0,1)] hover:-translate-y-2 transition-all group rounded-xl">
@@ -194,7 +194,7 @@ const App = () => {
              <div className="inline-block relative group text-center text-center">
                <div className="absolute -inset-1 bg-[#E67E22] rounded-full blur-xl opacity-20 group-hover:opacity-40 animate-pulse transition-opacity text-center text-center text-center text-center"></div>
                <div className="relative bg-[#E67E22] text-white font-shuji font-black text-base sm:text-lg md:text-3xl px-6 sm:px-12 py-4 sm:py-6 rounded-full shadow-2xl transform transition-transform group-hover:scale-105 active:scale-95 leading-tight overflow-hidden text-center text-center text-center text-center">
-                 <span className="whitespace-nowrap">そのもやもや、EGAO WORKSが</span><br className="md:hidden" /><span className="whitespace-nowrap">すべて笑顔に変えます！</span>
+                 <span className="whitespace-nowrap">そのもやもや, EGAO WORKSが</span><br className="md:hidden" /><span className="whitespace-nowrap">すべて笑顔に変えます!</span>
                </div>
              </div>
           </div>
@@ -204,15 +204,15 @@ const App = () => {
       <section id="about" className="py-24 md:py-32 bg-slate-900 text-white overflow-hidden relative text-left">
         <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-orange-500/10 rounded-full blur-[80px] -mr-48 -mt-48 text-center text-center text-center text-center"></div>
         <div className="max-w-5xl mx-auto px-6 relative z-10 text-center md:text-left text-center text-center text-center">
-          <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center">
+          <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center text-center">
             <div className="w-40 h-40 md:w-52 md:h-52 bg-slate-800 rounded-[2.5rem] overflow-hidden border-4 border-slate-700 flex-shrink-0 shadow-2xl relative group text-center text-center text-center text-center">
               <img src={ASSETS.about} alt="ITエンジニア" className="w-full h-full object-cover text-center text-center text-center text-center" onError={(e) => { e.target.style.display = 'none'; e.target.parentNode.innerHTML = '<div class="text-6xl flex items-center justify-center h-full text-center text-center text-center text-center">👨‍💻</div>'; }} />
             </div>
             <div className="flex-1 text-left text-left text-left text-left text-left text-left text-left text-left text-left">
-              <h2 className="text-2xl md:text-4xl font-black mb-8 text-orange-400 leading-tight tracking-tighter text-left text-left text-left text-left text-left">現役エンジニアが、あなたの街の<br className="hidden md:block" />「デジタル御用聞き」になった<span className="whitespace-nowrap">理由</span></h2>
-              <div className="space-y-6 text-slate-300 leading-relaxed text-base md:text-lg font-bold text-left text-left text-left text-left text-left">
-                <p>「素晴らしいお店なのに、もったいない……」</p>
-                <p>エンジニアとして活動する中で、そんな場面に何度も出会ってきました。良いサービスはあるのに、デジタルの壁が立ちはだかって魅力が届いていない。<span className="text-white underline decoration-orange-500 decoration-4 underline-offset-4 font-black">お店もお客様も笑顔にしたい</span>想いでEGAO WORKSを立ち上げました</p>
+              <h2 className="text-2xl md:text-4xl font-black mb-8 text-orange-400 leading-tight tracking-tighter text-left text-left text-left text-left text-left">現役エンジニアが, あなたの街の<br className="hidden md:block" />「デジタル御用聞き」になった<span className="whitespace-nowrap">理由</span></h2>
+              <div className="space-y-6 text-slate-300 leading-relaxed text-base md:text-lg font-bold text-left text-left text-left text-left text-left text-left">
+                <p>「素晴らしいお店なのに, もったいない……」</p>
+                <p>エンジニアとして活動する中で, そんな場面に何度も出会ってきました。良いサービスはあるのに, デジタルの壁が立ちはだかって魅力が届いていない。<span className="text-white underline decoration-orange-500 decoration-4 underline-offset-4 font-black">お店もお客様も笑顔にしたい</span>想いでEGAO WORKSを立ち上げました</p>
               </div>
             </div>
           </div>
@@ -223,14 +223,14 @@ const App = () => {
         <div className="max-w-7xl mx-auto">
           <div className="mb-16 text-center text-center text-center">
             <h2 className="text-3xl md:text-5xl font-black mb-6 text-orange-600 tracking-tighter text-center">安心の明朗会計プラン</h2>
-            <p className="text-lg text-slate-600 max-w-2xl mx-auto font-bold leading-relaxed text-center">「ITのことはよくわからないから、高額な請求が怖い…」<br />そんな不安をなくすため、EGAO Worksはすべて定額・コミコミ価格です</p>
+            <p className="text-lg text-slate-600 max-w-2xl mx-auto font-bold leading-relaxed text-center">「ITのことはよくわからないから, 高額な請求が怖い…」<br />そんな不安をなくすため, EGAO Worksはすべて定額・コミコミ価格です</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mb-16 text-center text-center">
             {pricingData.map((plan, index) => (
               <div key={index} className={`relative bg-white rounded-[2.5rem] shadow-xl overflow-hidden border-2 flex flex-col ${plan.recommend ? 'border-orange-500 md:scale-105 z-10' : 'border-transparent'} p-6 md:p-8 text-center`}>
-                {plan.recommend && <div className="absolute top-0 right-0 bg-orange-500 text-white px-4 py-1 rounded-bl-xl text-xs font-black uppercase text-center text-center text-center text-center text-center text-center">一番人気！</div>}
+                {plan.recommend && <div className="absolute top-0 right-0 bg-orange-500 text-white px-4 py-1 rounded-bl-xl text-xs font-black uppercase text-center text-center text-center text-center text-center text-center">一番人気!</div>}
                 <h3 className="text-lg font-black mb-4 text-slate-800 text-center">{plan.title}</h3>
-                <div className="flex items-baseline mb-6 justify-center">
+                <div className="flex items-baseline mb-6 justify-center text-center text-center">
                   <span className="text-2xl md:text-3xl font-black text-slate-900 tracking-tighter">¥{plan.price}</span>
                   {plan.unit ? <span className="text-slate-500 ml-1 text-xs font-bold text-center">{plan.unit}</span> : <span className="text-slate-500 ml-1 text-xs font-bold text-center"> (税込)〜</span>}
                 </div>
@@ -251,7 +251,7 @@ const App = () => {
           <div className="bg-white rounded-[2.5rem] shadow-lg p-8 md:p-12 border border-slate-100 mb-16 max-w-5xl mx-auto text-left text-center">
             <div className="flex flex-col md:flex-row items-center justify-between gap-8 text-center text-center text-center">
               <div className="flex-1 text-center md:text-left text-center text-center text-center">
-                <div className="inline-flex items-center gap-2 text-green-600 font-black mb-2 uppercase tracking-tighter text-center text-center text-center text-center text-center text-center text-center"><Zap size={20} /> <span>まずは気軽に相談から！</span></div>
+                <div className="inline-flex items-center gap-2 text-green-600 font-black mb-2 uppercase tracking-tighter text-center text-center text-center text-center text-center text-center text-center"><Zap size={20} /> <span>まずは気軽に相談から!</span></div>
                 <h3 className="text-2xl font-black mb-4 text-left text-left text-left text-left text-left text-left text-left">{freeConsultation.title}</h3>
                 <p className="text-slate-600 mb-6 font-bold leading-relaxed text-left text-left text-left text-left text-left text-left text-left">{freeConsultation.description}。どんなに小さな「困った」でも構いません。あなたのお店をデジタルで元気にするヒントを一緒に探しましょう</p>
                 <div className="flex flex-wrap gap-3">
